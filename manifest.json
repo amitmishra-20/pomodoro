@@ -1,0 +1,27 @@
+{
+  "name": "Gentle Timer",
+  "short_name": "Gentle Timer",
+  "description": "A calm, visual pomodoro timer for ADHD and neurodivergent focus.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F6F3",
+  "theme_color": "#2F3E4E",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["productivity", "utilities", "health-fitness"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Crect width='1024' height='1024' rx='220' fill='%234a90d9'/%3E%3Ccircle cx='512' cy='512' r='340' fill='none' stroke='%23ffffff' stroke-width='28' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Crect width='1024' height='1024' rx='220' fill='%234a90d9'/%3E%3Ccircle cx='512' cy='512' r='340' fill='none' stroke='%23ffffff' stroke-width='28' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
